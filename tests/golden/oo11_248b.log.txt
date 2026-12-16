@@ -1,0 +1,21 @@
+oo11_248b: DTAG-2 unpack log written by dtg2wav 0.1.0
+generated 2026-12-16 03:40:00
+
+=== chip oo11_248b011  (2162714 bytes, tag 245, header date 2011-09-05)
+  flash blocks 1910..2047 (8 in file), tag clock 2011-09-05 13:49:04 .. 2011-09-05 13:49:11
+  note: file header says 138 blocks, file holds 8
+  chunks: 1866   unparsed tail: 0 bytes (0 not 0xFF)
+  AUDIO  fs 192000 Hz, 2 ch, 1821/1821 chunks, 1638900 samples = 8.536 s, measured fs 192005.627 Hz, compression 3.089
+         time stamps 2 .. 8533 ms, sub-frames per chunk {2: 1821}
+         first audio sample(s): [0, 0]
+         last audio sample(s):  [11, 8]
+         bad matches between consecutive chunks: 0
+  SENSOR fs 50 Hz, 12 ch, 42 chunks, 420 samples = 8.400 s, time stamps 117 .. 8317 ms
+  BAD CHUNK 1865 in block 1917: truncated chunk (id 48, t=8538 ms) (last chunk of chip: cut off by the chip change / end of recording)
+
+=== SUMMARY
+  chips: 1   audio: 1638900 samples = 8.536 s at 192000 Hz (WAV frames incl. per-chip overlap sample: 1638901)
+  sensor: 420 samples = 8.400 s at 50 Hz
+  audio time stamps span 8.536 s
+  chunk errors: 1 x truncated chunk
+  bad matches inside chips: 0

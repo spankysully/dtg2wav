@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+message: "If you use dtg2wav, please cite it as below."
+title: "dtg2wav: an open-source decoder for DTAG-2 .dtg archives"
+type: software
+version: 0.1.0
+date-released: "2026-12-16"
+license: GPL-3.0-or-later
+authors:
+  # TODO(Kyle): replace the placeholders with your real name before publishing.
+  - family-names: "[SURNAME]"
+    given-names: "Kyle"
+    alias: "SpankySully"
+    affiliation: "Sully Games"
+repository-code: "https://github.com/GITHUB_OWNER/dtg2wav"
+doi: "10.5281/zenodo.XXXXXXX"   # placeholder: fill in after archiving the release on Zenodo
+keywords:
+  - DTAG
+  - DTAG-2
+  - bioacoustics
+  - biologging
+  - killer whale
+  - X3
+references:
+  - type: data
+    title: "Males miss and females forgo: auditory masking from vessel noise impairs foraging efficiency and success in killer whales - ALL 2009 & 2010 AUDIO DATA"
+    authors:
+      - family-names: "Tennessen"
+        given-names: "Jennifer Beissinger"
+      - family-names: "Holt"
+        given-names: "Marla"
+      - family-names: "Wright"
+        given-names: "Brianna"
+    doi: "10.5281/zenodo.13333019"
+    year: 2024
+  - type: data
+    title: "Males miss and females forgo: auditory masking from vessel noise impairs foraging efficiency and success in killer whales - ALL 2011 & 2014 AUDIO DATA"
+    authors:
+      - family-names: "Tennessen"
+        given-names: "Jennifer Beissinger"
+      - family-names: "Holt"
+        given-names: "Marla"
+      - family-names: "Wright"
+        given-names: "Brianna"
+    doi: "10.5281/zenodo.13328931"
+    year: 2024
+  - type: article
+    title: "Low complexity lossless compression of underwater sound recordings"
+    authors:
+      - family-names: "Johnson"
+        given-names: "Mark"
+      - family-names: "Partan"
+        given-names: "J."
+      - family-names: "Hurst"
+        given-names: "T."
+    journal: "The Journal of the Acoustical Society of America"
+    volume: 133
+    issue: 3
+    start: 1387
+    end: 1398
+    year: 2013
+    doi: "10.1121/1.4776206"

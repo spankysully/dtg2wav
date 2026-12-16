@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.numba_cache/
+# decoded output, if written inside the checkout
+*.wav
+*.swv
+*.part
+_dtg2wav/

@@ -1,0 +1,36 @@
+{
+  "_comment": "Expected outputs of dtg2wav on the 8-flash-block fixtures in tests/fixtures. wav/swv payload hashes were checked on 2026-12-16 to equal the leading bytes of the full-chip .wav/.swv files produced on 2026-11-27 (decoded/oo09_247a/oo09_247a012.*, decoded/oo11_248b/oo11_248b011.*).",
+  "oo09_247a012": {
+    "deployment": "oo09_247a",
+    "source": "Tennessen et al. 2024, Zenodo 10.5281/zenodo.13333019, oo09_247a/oo09_247a012.dtg, first 8 flash blocks",
+    "fixture_sha256": "75c88879162814d0f9d1176a4f9b6aaf60bfb6029b7d8eac7adf951fedfbe95e",
+    "wav_sha256": "3fec0cc2146bd63acc3d4be552db25a52e4997c85d3717038b5e4540a6be01a7",
+    "swv_sha256": "c6d9f1bccd3a19e1c4f2ebaf1b30c447af48324892ef67023a6846d0aefe6556",
+    "txt_golden": "golden/oo09_247a012.slice8.txt",
+    "log_golden": "golden/oo09_247a.log.txt",
+    "audio_fs": 96000,
+    "audio_samples": 1594800,
+    "sensor_samples": 830,
+    "tag_id": 243
+  },
+  "oo11_248b011": {
+    "deployment": "oo11_248b",
+    "source": "Tennessen et al. 2024, Zenodo 10.5281/zenodo.13328931, oo11_248b/oo11_248b011.dtg, first 8 flash blocks",
+    "fixture_sha256": "75f87124cc5d7874e01b1173001ac16d813e7e2d78cb6b7009077194308e5d53",
+    "wav_sha256": "b6731b82157a087318e67360ad527e44397ae372cdf74bba19be6955f311a02a",
+    "swv_sha256": "2edb0c724ac928e693f4cc0b84ad9118c9c6753899758e6e3fcb8b750dab1d4e",
+    "txt_golden": "golden/oo11_248b011.slice8.txt",
+    "log_golden": "golden/oo11_248b.log.txt",
+    "audio_fs": 192000,
+    "audio_samples": 1638900,
+    "sensor_samples": 420,
+    "tag_id": 245
+  },
+  "full_chip_oo09_247a012": {
+    "_comment": "Optional: set DTG2WAV_FULL_CHIP to the complete oo09_247a012.dtg (90,832,924 bytes) to run the full-chip golden test.",
+    "dtg_sha256": "bfd7cb141a31baf8c258d25f9115ef544ea3092d771e42a2553e41454dd1487e",
+    "wav_sha256": "2462e36e4585677802d0d49789709efc7d4a5b9d9f850bc6d4684912d48df3e3",
+    "swv_sha256": "0e1b7a12dbb028c0a160e76e075c39210898759604c32daeba611c97002ddae6",
+    "txt_sha256": "18692a753025dde73d3838d7657a63889c3dd6aadb42da49066c942dc3318b5c"
+  }
+}
