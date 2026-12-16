@@ -6,8 +6,7 @@ version: 0.1.0
 date-released: "2026-12-16"
 license: GPL-3.0-or-later
 authors:
-  # TODO(Kyle): replace the placeholders with your real name before publishing.
-  - family-names: "[SURNAME]"
+  - family-names: "Sullivan"
     given-names: "Kyle"
     alias: "SpankySully"
     affiliation: "Sully Games"

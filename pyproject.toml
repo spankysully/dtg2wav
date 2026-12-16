@@ -9,7 +9,7 @@ description = "Open-source unpacker for DTAG-2 .dtg archives (audio + sensors)"
 readme = "README.md"
 license = { text = "GPL-3.0-or-later" }
 requires-python = ">=3.9"
-authors = [{ name = "Kyle (SpankySully)" }]
+authors = [{ name = "Kyle Sullivan" }]
 keywords = ["DTAG", "DTAG-2", "bioacoustics", "biologging", "marine mammals", "X3"]
 classifiers = [
   "Development Status :: 4 - Beta",
