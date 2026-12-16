@@ -24,8 +24,8 @@ validate = ["scipy", "matplotlib"]
 test = ["pytest"]
 
 [project.urls]
-Homepage = "https://github.com/GITHUB_OWNER/dtg2wav"
-Documentation = "https://github.com/GITHUB_OWNER/dtg2wav/blob/main/FORMAT.md"
+Homepage = "https://github.com/spankysully/dtg2wav"
+Documentation = "https://github.com/spankysully/dtg2wav/blob/main/FORMAT.md"
 
 [project.scripts]
 dtg2wav = "dtg2wav.cli:main"

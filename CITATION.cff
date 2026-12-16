@@ -11,7 +11,7 @@ authors:
     given-names: "Kyle"
     alias: "SpankySully"
     affiliation: "Sully Games"
-repository-code: "https://github.com/GITHUB_OWNER/dtg2wav"
+repository-code: "https://github.com/spankysully/dtg2wav"
 doi: "10.5281/zenodo.XXXXXXX"   # placeholder: fill in after archiving the release on Zenodo
 keywords:
   - DTAG
