@@ -20,6 +20,8 @@ machine-readable form.
 The container and codec were reverse-engineered from the data. [FORMAT.md](FORMAT.md)
 describes the `.dtg` layout as the code understands it.
 
+We're releasing this openly in the hope it helps researchers and teams working on interspecies communication, including entrants to the XPRIZE Interspecies Communication challenge, get at decades of archived DTAG recordings.
+
 ## Install
 
 Needs Python 3.9 or newer. `numpy` and `numba` are installed automatically.
