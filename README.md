@@ -187,6 +187,8 @@ Soundtags documentation and tools (Mark Johnson, University of St Andrews / WHOI
 is included here. `makecuetab.m` and `swvread.m` were used to work out the expected output
 formats.
 
+This decoder was developed with AI coding assistance (Fable 5.2) and validated byte-for-byte against reference decodes (see [docs/validation_tennessen2024.md](docs/validation_tennessen2024.md)).
+
 ## License
 
 GPL-3.0-or-later, see [LICENSE](LICENSE). The test fixtures are data, not code, and remain
