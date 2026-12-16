@@ -154,7 +154,6 @@ If you use dtg2wav, please cite it (see [CITATION.cff](CITATION.cff)):
 > Sullivan, K.. (2026). *dtg2wav: an open-source decoder for DTAG-2 .dtg
 > archives* (Version 0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25280808
 
-(The DOI is a placeholder until the release is archived on Zenodo.)
 
 ## Credits and data
 
