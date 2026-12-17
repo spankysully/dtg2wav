@@ -156,7 +156,7 @@ def write_deployment_log(dep, outdir, results, failures):
 def main(argv=None):
     ap = argparse.ArgumentParser(
         prog="dtg2wav",
-        description="Unpack DTAG-2 .dtg archives to .wav (audio), .swv (sensors) and .txt (chunk log).")
+        description="Unpack DTAG-2 (and, experimentally, DTAG-3) .dtg archives to .wav (audio), .swv (sensors) and .txt (chunk log).")
     ap.add_argument("inputs", nargs="*", metavar="INPUT",
                     help="deployment directory, a .dtg file, a glob of chips, or a directory tree "
                          "(same as --input)")
@@ -177,7 +177,28 @@ def main(argv=None):
     deps = find_deployments(inputs)
     if not deps:
         raise SystemExit("dtg2wav: no .dtg files found")
-    multi = len(deps) > 1
+    # DTAG-3 ("DTAG 3.0") chips go through the experimental dtag3 path
+    from . import dtag3
+    d3 = {d: c for d, c in deps.items() if c and dtag3.is_dtag3(c[0])}
+    for dep in d3:
+        deps.pop(dep)
+    multi = len(deps) + len(d3) > 1
+    for dep, chips in d3.items():
+        outdir = os.path.join(args.output, dep) if multi else args.output
+        meta = os.path.join(outdir, "_dtg2wav")
+        os.makedirs(meta, exist_ok=True)
+        print(f"dtg2wav {__version__}: {dep}: {len(chips)} DTAG-3 chip(s) "
+              "(d3read.exe-compatible decoder)", flush=True)
+        for c in chips:
+            base = os.path.splitext(os.path.basename(c))[0]
+            st = dtag3.unpack_chip3(c, outdir, not args.no_audio, not args.no_sensors)
+            with open(os.path.join(meta, base + ".json"), "w") as f:
+                json.dump(st, f, indent=1, default=str)
+            print(f"  {base}: {st['chunks']} chunks ({st['bad_hdr_chunks']} bad header, "
+                  f"{st['bad_crc_chunks']} bad data CRC), {st['x3_failed']} X3 chunks zeroed, "
+                  f"{len(st['gap_fills'])} gaps filled, outputs {st['outputs']}", flush=True)
+    if not deps:
+        return 0
     jobs = []
     state = {}
     for dep, chips in deps.items():

@@ -1,6 +1,6 @@
 # dtg2wav - open-source decoder for DTAG-2 ".dtg" archives
 # Copyright (C) 2026  dtg2wav contributors.  License: GPL-3.0-or-later (see LICENSE)
-"""dtg2wav: unpack DTAG-2 ``.dtg`` archives to .wav / .swv / .txt."""
+"""dtg2wav: unpack DTAG-2 and DTAG-3 ``.dtg`` archives to .wav / .swv / .txt."""
 import os as _os
 
 # keep numba's on-disk cache off network shares

@@ -5,12 +5,12 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "dtg2wav"
 version = "0.1.0"
-description = "Open-source unpacker for DTAG-2 .dtg archives (audio + sensors)"
+description = "Open-source unpacker for DTAG-2 and DTAG-3 .dtg archives (audio + sensors)"
 readme = "README.md"
 license = { text = "GPL-3.0-or-later" }
 requires-python = ">=3.9"
 authors = [{ name = "Kyle Sullivan" }]
-keywords = ["DTAG", "DTAG-2", "bioacoustics", "biologging", "marine mammals", "X3"]
+keywords = ["DTAG", "DTAG-2", "DTAG-3", "bioacoustics", "biologging", "marine mammals", "X3"]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Intended Audience :: Science/Research",
