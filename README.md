@@ -1,6 +1,6 @@
 # dtg2wav
 
-Open-source unpacker for **DTAG-2 `.dtg` archives**, the raw files written by DTAG-2
+Open-source unpacker for **DTAG-2 and DTAG-3 `.dtg` archives**, the raw files written by DTAG
 sound and movement tags. The original unpacker, `ffsrdall.exe` (Mark Johnson,
 Soundtags), is no longer distributed. `dtg2wav` is written in pure Python with
 [numba](https://numba.pydata.org/).
@@ -17,8 +17,8 @@ For every chip it writes the same kinds of files that `ffsrdall` wrote:
 It also writes `_dtg2wav/<chip>.json` and `_dtg2wav/summary.json` with the same numbers in
 machine-readable form.
 
-The container and codec were reverse-engineered from the data. [FORMAT.md](FORMAT.md)
-describes the `.dtg` layout as the code understands it.
+The container and codec were reverse-engineered from the data. [FORMAT.md](FORMAT.md) (DTAG-2) and [FORMAT_DTAG3.md](FORMAT_DTAG3.md) (DTAG-3)
+describe the `.dtg` layouts as the code understands them.
 
 We're releasing this openly in the hope it helps researchers and teams working on interspecies communication, including entrants to the XPRIZE Interspecies Communication challenge, get at decades of archived DTAG recordings.
 
@@ -88,7 +88,8 @@ and both are printed in the log.
 
 ## Tested on
 
-* **DTAG-2 only** (file magic `DTAG 2.0`). DTAG-1, DTAG-3 and DTAG-4 files are not supported.
+* **DTAG-2** (file magic `DTAG 2.0`) and **DTAG-3** (file magic `DTAG 3.0`). DTAG-1 and DTAG-4 files are not supported.
+* **DTAG-3 validation:** byte-identical `.wav` and `.swv` output to St Andrews `d3read.exe` 1.1 on a real chip (Videsen et al. 2017, `mn238b002.dtg`, 2 h 18 min of 120 kHz stereo audio plus 80-channel 20 Hz sensors); see [docs/validation_dtag3_videsen2017.md](docs/validation_dtag3_videsen2017.md).
 * The public Tennessen et al. 2024 northern resident killer whale dataset: 165 chips from
   25 deployments, recorded in 2009-2014 on 6 different tags. The 2009 deployments are
   96 kHz and the 2010-2014 deployments are 192 kHz. All are 2-channel, 16-bit audio with
